@@ -9,4 +9,3 @@ tun-included-routes = %INSERT% 10.7.0.1/32
 
 [IP Rewrite]
 10.7.0.1 = reflect
-198.18.0.2 = reflect
